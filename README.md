@@ -18,7 +18,7 @@ A free Windows app that opens up Discord, and more, without the hassle.
 
 ### Credits · تشکر
 
-Server lists from [barry-far/V2ray-config](https://github.com/barry-far/V2ray-config) and [0xRadikal/Free-v2ray-Configs](https://github.com/0xRadikal/Free-v2ray-Configs). Built on [sing-box](https://github.com/SagerNet/sing-box), [Xray-core](https://github.com/XTLS/Xray-core) and [Wintun](https://www.wintun.net).
+Server lists from [0xRadikal/Free-v2ray-Configs](https://github.com/0xRadikal/Free-v2ray-Configs), [patterniha/Free-Configs](https://github.com/patterniha/Free-Configs) and [mahsanet/MahsaFreeConfig](https://github.com/mahsanet/MahsaFreeConfig). Site lists from [sing-geosite](https://github.com/SagerNet/sing-geosite), [sing-geoip](https://github.com/SagerNet/sing-geoip) and [Sinfonietta/hostfiles](https://github.com/Sinfonietta/hostfiles). Built on [sing-box](https://github.com/SagerNet/sing-box), [Xray-core](https://github.com/XTLS/Xray-core) and [Wintun](https://www.wintun.net).
 
 ### License · مجوز
 
