@@ -6,6 +6,9 @@
 
 **Discord without limits** · دیسکورد بدون محدودیت
 
+[![Stars](https://img.shields.io/github/stars/actually-aloy/papion?style=flat&label=Stars)](https://github.com/actually-aloy/papion/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/actually-aloy/papion/total?style=flat&label=Downloads)](https://github.com/actually-aloy/papion/releases)
+
 A free Windows app that opens up Discord, and more, without the hassle.
 برنامه‌ی رایگان ویندوز که دیسکورد و چند چیز دیگه رو بدون دردسر برات باز می‌کنه.
 
